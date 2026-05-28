@@ -1,0 +1,13 @@
+{
+  "issue_id": null,
+  "failing_test_id": null,
+  "failing_test_output_safe_view": null,
+  "localized_files_safe_view": [],
+  "patch_summary_safe_view": null,
+  "repair_iteration_count": 0,
+  "pytest_before_safe_view": null,
+  "pytest_after_safe_view": null,
+  "rollback_notes_safe_view": null,
+  "remote_push_attempted": false,
+  "github_pr_attempted": false
+}

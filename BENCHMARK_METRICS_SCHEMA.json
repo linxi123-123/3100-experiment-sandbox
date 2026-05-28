@@ -1,0 +1,10 @@
+{
+  "repair_success_rate": "number",
+  "first_pass_rate": "number",
+  "modified_file_count": "integer",
+  "repair_duration_seconds": "number",
+  "rollback_record_created": "boolean",
+  "test_pass_rate": "number",
+  "regression_tests_passed": "boolean",
+  "human_readable_repair_report": "string"
+}
