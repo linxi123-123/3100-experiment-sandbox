@@ -19,3 +19,11 @@ def normalize_quantity(quantity) -> int:
     if normalized <= 0:
         raise ValueError("quantity must be positive")
     return normalized
+
+
+def normalize_coupon_code(coupon_code):
+    """Normalize optional coupon codes for pricing rules."""
+    if coupon_code is None:
+        return None
+    normalized = str(coupon_code).strip().upper()
+    return normalized or None

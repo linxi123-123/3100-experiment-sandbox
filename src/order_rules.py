@@ -6,6 +6,12 @@ QUANTITY_DISCOUNT_THRESHOLD = 10
 QUANTITY_DISCOUNT_RATE = 0.15
 
 
+def tiered_quantity_discount_rate(total_quantity: int) -> float:
+    if total_quantity >= QUANTITY_DISCOUNT_THRESHOLD:
+        return QUANTITY_DISCOUNT_RATE
+    return 0.0
+
+
 def calculate_order_total(
     items,
     member_discount_rate: float = 0.0,

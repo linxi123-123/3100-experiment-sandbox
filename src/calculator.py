@@ -31,3 +31,8 @@ def protect_minimum_total(total: float, minimum_total: float) -> float:
     if minimum_total < 0:
         raise ValueError("minimum_total must not be negative")
     return max(total, minimum_total)
+
+
+def round_currency(amount: float) -> float:
+    """Round a currency amount to cents."""
+    return round(amount + 1e-9, 2)
